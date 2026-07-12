@@ -1,0 +1,6 @@
+__pycache__
+*.pyc
+runs/
+*.mp4
+*.avi
+.ipynb_checkpoints
