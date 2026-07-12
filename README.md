@@ -89,7 +89,11 @@ Response:
 
 ## Model Weights
 
-The trained model (`best.pt`, ~43 MB) exceeds GitHub's file size limit and is hosted separately. Download it and place it in the project root before building the Docker image.
+The trained model (`best.pt`, ~43 MB) exceeds GitHub's file size limit and is hosted on [Hugging Face Hub](https://huggingface.co/baturalpoz06/perimeter-monitoring-yolov8s). Download it and place it in the project root before building the Docker image or running the API locally:
+
+```bash
+wget https://huggingface.co/baturalpoz06/perimeter-monitoring-yolov8s/resolve/main/best.pt
+```
 
 ## Project Structure
 
